@@ -1,0 +1,43 @@
+# CODEOWNERS for sample-istio-on-eksauto
+#
+# Each line is a file pattern followed by one or more owners.
+# Owners will be automatically requested for review when someone opens
+# a pull request that modifies matching files.
+#
+# Order matters: the LAST matching pattern takes precedence.
+# Docs: https://docs.github.com/articles/about-code-owners
+
+# ---- Default owners for everything in the repo ----
+*                               @dshamanthreddy @nivipr
+
+# ---- Documentation ----
+*.md                            @dshamanthreddy @nivipr
+/README.md                      @dshamanthreddy @nivipr
+/CONTRIBUTING.md                @dshamanthreddy @nivipr
+/CODE_OF_CONDUCT.md             @dshamanthreddy @nivipr
+
+# ---- Repo meta / CI / GitHub config ----
+/.github/                       @dshamanthreddy @nivipr
+/.github/workflows/             @dshamanthreddy @nivipr
+/CODEOWNERS                     @dshamanthreddy @nivipr
+/.github/CODEOWNERS             @dshamanthreddy @nivipr
+
+# ---- Infrastructure as code (uncomment and adjust as you add them) ----
+# /terraform/                   @dshamanthreddy @nivipr
+# /cdk/                         @dshamanthreddy @nivipr
+# /eksctl/                      @dshamanthreddy @nivipr
+# *.tf                          @dshamanthreddy @nivipr
+# *.yaml                        @dshamanthreddy @nivipr
+# *.yml                         @dshamanthreddy @nivipr
+
+# ---- Kubernetes / Istio manifests (uncomment as needed) ----
+# /manifests/                   @dshamanthreddy @nivipr
+# /istio/                       @dshamanthreddy @nivipr
+# /helm/                        @dshamanthreddy @nivipr
+
+# ---- Scripts ----
+# /scripts/                     @dshamanthreddy @nivipr
+# *.sh                          @dshamanthreddy @nivipr
+
+# ---- License / legal ----
+/LICENSE                        @dshamanthreddy @nivipr
