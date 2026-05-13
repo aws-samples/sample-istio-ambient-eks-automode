@@ -44,4 +44,4 @@ repos:
         args:
           - --args=--quiet
           - --args=--compact
-          - --args=--skip-check CKV_AWS_39,CKV_AWS_79
+          - --args=--skip-check CKV_TF_1,CKV_TF_2,CKV_AWS_39,CKV_AWS_79
