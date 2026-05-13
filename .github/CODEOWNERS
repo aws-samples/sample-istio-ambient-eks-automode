@@ -8,36 +8,36 @@
 # Docs: https://docs.github.com/articles/about-code-owners
 
 # ---- Default owners for everything in the repo ----
-*                               @dshamanthreddy @nivipr
+*                               @dshamanthreddy @nivipr @dms486
 
 # ---- Documentation ----
-*.md                            @dshamanthreddy @nivipr
-/README.md                      @dshamanthreddy @nivipr
-/CONTRIBUTING.md                @dshamanthreddy @nivipr
-/CODE_OF_CONDUCT.md             @dshamanthreddy @nivipr
+*.md                            @dshamanthreddy @nivipr @dms486
+/README.md                      @dshamanthreddy @nivipr @dms486
+/CONTRIBUTING.md                @dshamanthreddy @nivipr @dms486
+/CODE_OF_CONDUCT.md             @dshamanthreddy @nivipr @dms486
 
 # ---- Repo meta / CI / GitHub config ----
-/.github/                       @dshamanthreddy @nivipr
-/.github/workflows/             @dshamanthreddy @nivipr
-/CODEOWNERS                     @dshamanthreddy @nivipr
-/.github/CODEOWNERS             @dshamanthreddy @nivipr
+/.github/                       @dshamanthreddy @nivipr @dms486
+/.github/workflows/             @dshamanthreddy @nivipr @dms486
+/CODEOWNERS                     @dshamanthreddy @nivipr @dms486
+/.github/CODEOWNERS             @dshamanthreddy @nivipr @dms486
 
 # ---- Infrastructure as code (uncomment and adjust as you add them) ----
-# /terraform/                   @dshamanthreddy @nivipr
-# /cdk/                         @dshamanthreddy @nivipr
-# /eksctl/                      @dshamanthreddy @nivipr
-# *.tf                          @dshamanthreddy @nivipr
-# *.yaml                        @dshamanthreddy @nivipr
-# *.yml                         @dshamanthreddy @nivipr
+# /terraform/                   @dshamanthreddy @nivipr @dms486
+# /cdk/                         @dshamanthreddy @nivipr @dms486
+# /eksctl/                      @dshamanthreddy @nivipr @dms486
+# *.tf                          @dshamanthreddy @nivipr @dms486
+# *.yaml                        @dshamanthreddy @nivipr @dms486
+# *.yml                         @dshamanthreddy @nivipr @dms486
 
 # ---- Kubernetes / Istio manifests (uncomment as needed) ----
-# /manifests/                   @dshamanthreddy @nivipr
-# /istio/                       @dshamanthreddy @nivipr
-# /helm/                        @dshamanthreddy @nivipr
+# /manifests/                   @dshamanthreddy @nivipr @dms486
+# /istio/                       @dshamanthreddy @nivipr @dms486
+# /helm/                        @dshamanthreddy @nivipr @dms486
 
 # ---- Scripts ----
-# /scripts/                     @dshamanthreddy @nivipr
-# *.sh                          @dshamanthreddy @nivipr
+# /scripts/                     @dshamanthreddy @nivipr @dms486
+# *.sh                          @dshamanthreddy @nivipr @dms486
 
 # ---- License / legal ----
-/LICENSE                        @dshamanthreddy @nivipr
+/LICENSE                        @dshamanthreddy @nivipr @dms486
