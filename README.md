@@ -310,6 +310,36 @@ rm ui-values.yaml
 terraform destroy --auto-approve
 ```
 
+## Pre-commit hooks
+
+This repo ships with a [`pre-commit`](https://pre-commit.com) configuration that
+runs `terraform fmt`, `terraform validate`, `tflint`, `tfsec`, and `Checkov` on
+every commit. The same scanners run in CI via
+[`.github/workflows/terraform-security-scan.yml`](.github/workflows/terraform-security-scan.yml).
+
+### One-time setup
+
+```sh
+# Install the pre-commit framework (macOS)
+brew install pre-commit tflint tfsec checkov terraform-docs
+
+# Or via pip
+pip install pre-commit checkov
+
+# Install the git hook into this repo
+pre-commit install
+```
+
+### Run against all files
+
+```sh
+pre-commit run --all-files
+```
+
+After install, the hooks run automatically on `git commit` and block commits
+that introduce formatting or security issues. To skip hooks for a specific
+commit (not recommended), use `git commit --no-verify`.
+
 ## Security
 
 See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more information.
